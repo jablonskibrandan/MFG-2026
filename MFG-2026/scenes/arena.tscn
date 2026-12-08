@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://0xnbd6pkbexx"]
+
+[ext_resource type="Script" uid="uid://bnhmevq32y8ks" path="res://scripts/arena.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/wave_director.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/speaker.tscn" id="5"]
+
+[node name="Arena" type="Node2D" unique_id=1643181966]
+script = ExtResource("1")
+
+[node name="Props" type="Node2D" parent="." unique_id=56591575]
+
+[node name="Speaker1" parent="Props" unique_id=175130249 instance=ExtResource("5")]
+position = Vector2(170, 200)
+
+[node name="Speaker2" parent="Props" unique_id=1595132217 instance=ExtResource("5")]
+position = Vector2(790, 200)
+
+[node name="Speaker3" parent="Props" unique_id=1164612277 instance=ExtResource("5")]
+position = Vector2(170, 610)
+
+[node name="Speaker4" parent="Props" unique_id=1576117728 instance=ExtResource("5")]
+position = Vector2(790, 610)
+
+[node name="Enemies" type="Node2D" parent="." unique_id=1291140348]
+
+[node name="Player" parent="." unique_id=321941167 instance=ExtResource("2")]
+position = Vector2(480, 400)
+
+[node name="Attacks" type="Node2D" parent="." unique_id=1967019722]
+
+[node name="WaveDirector" parent="." unique_id=1027482378 instance=ExtResource("3")]
+
+[node name="HUD" parent="." unique_id=1189139822 instance=ExtResource("4")]

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/enemy.gd" id="1"]
+[sub_resource type="CircleShape2D" id="Circle"]
+radius = 13.0
+[node name="Grunt" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("1")
+max_health = 35.0
+move_speed = 95.0
+contact_damage = 10.0
+body_radius = 13.0
+body_color = Color(0.83, 0.35, 0.41, 1)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Circle")

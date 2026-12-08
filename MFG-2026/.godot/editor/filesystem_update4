@@ -1,0 +1,8 @@
+res://scenes/arena.tscn
+res://scripts/enemy.gd
+res://scripts/hud.gd
+res://scripts/arena.gd
+res://scripts/player.gd
+res://scripts/prop.gd
+res://scripts/soundwave.gd
+res://scripts/wave_director.gd
