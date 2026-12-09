@@ -6,4 +6,4 @@ extends Node
 @export var song_audio: AudioStream
 @export var tracks: Array[BeatTrack]
 ## Fires when the player presses a button. Gives accuracy score
-signal on_hit(ACCURACY)
+signal on_hit(accuracy: AccuracyData.ACCURACY)
