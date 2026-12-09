@@ -1,0 +1,4 @@
+res://scenes/player.tscn
+res://scripts/Rhythm/rhythm_component.gd
+res://scripts/Rhythm/track.gd
+res://scripts/Rhythm/accuracy_data.gd
